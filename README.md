@@ -1,0 +1,2 @@
+# Flashpayz-global-
+App
